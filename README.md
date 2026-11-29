@@ -4,7 +4,7 @@
 
 
  
-                ☆⏜⏝⏜⏝✦ _ " At the end of everything, hold onto anything. " ⭐︎ _  ☆⏜⏝⏜⏝✦
+                ☆‿︵‿︵✦ _ " At the end of everything, hold onto anything. " ⭐︎ _  ☆‿︵‿︵✦
                                               🍂🎸🐈‍⬛
 
  <img width="20" height="20" alt="tumblr_750724ae0b66fa6abb5f153db2b6f5d7_ec991e4c_75" src="https://github.com/user-attachments/assets/731e80c7-18e8-4619-adc0-c015bb27bf7b" /><img width="498" height="329" alt="maeborowski-mae" src="https://github.com/user-attachments/assets/e5c63090-6898-46f4-9bb4-c4301338a071" /><img width="20" height="20" alt="tumblr_750724ae0b66fa6abb5f153db2b6f5d7_ec991e4c_75" src="https://github.com/user-attachments/assets/29ab4ba4-9ed4-489a-af73-43e2f7a43d43" />
