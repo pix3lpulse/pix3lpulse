@@ -19,3 +19,4 @@
                                           _ „ Gregg rulz ok 
 
 <img width="20" height="20" alt="tumblr_750724ae0b66fa6abb5f153db2b6f5d7_ec991e4c_75" src="https://github.com/user-attachments/assets/5bfb6988-542d-4907-ba79-4c9bd40a1b53" /><img width="485" height="256" alt="nitw-night-in-the-woods" src="https://github.com/user-attachments/assets/a95d2634-7cd9-47a3-a3f3-74538914250a" /><img width="20" height="20" alt="tumblr_750724ae0b66fa6abb5f153db2b6f5d7_ec991e4c_75" src="https://github.com/user-attachments/assets/7e220b0e-eac5-4f68-a17c-2d8ce681192c" />
+I actually winged this readme shit so apologies if it looks awful
