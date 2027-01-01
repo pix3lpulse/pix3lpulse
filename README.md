@@ -1,4 +1,4 @@
-I actually winged this readme so apologies if it looks awful because idk what im doing
+I actually winged this readme so apologies if it looks so dogshit because idk what im doing
 
 <img width="40" height="18" alt="cfc4b39dbafbcbca5a5fdc7c7341b1bb0c303c5b" src="https://github.com/user-attachments/assets/9334e0a4-98db-4a0d-8393-ccedd1bf6940" />
 <img width="150" height="20" alt="c3" src="https://github.com/user-attachments/assets/11bf6280-6622-42c7-a3af-b89a2c7586d8" />
