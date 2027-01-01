@@ -28,5 +28,5 @@ I actually winged this readme so apologies if it looks so dogshit because idk wh
 
 
 <img width="194" height="135" alt="beeper" src="https://github.com/user-attachments/assets/96634e61-cbda-4fe6-93c4-f262ba503b0e" />
-idk what else to put here whatever
+idk what else to put here 
 
