@@ -1,23 +1,23 @@
 I actually winged this readme so apologies if it looks so dogshit because idk what im doing
 
-<img width="40" height="18" alt="cfc4b39dbafbcbca5a5fdc7c7341b1bb0c303c5b" src="https://github.com/user-attachments/assets/9334e0a4-98db-4a0d-8393-ccedd1bf6940" />
-<img width="150" height="20" alt="c3" src="https://github.com/user-attachments/assets/11bf6280-6622-42c7-a3af-b89a2c7586d8" />
-<img width="150" height="20" alt="b45" src="https://github.com/user-attachments/assets/93a85429-b003-446a-a154-748a26f3d3f4" />
 
-
- 
-                    ☆‿︵‿︵✦ _ " At the end of everything, hold onto anything. " ⭐︎ _  ☆‿︵‿︵✦
-                                                🍂🎸🐈‍⬛
-
-<img width="20" height="20" alt="tumblr_750724ae0b66fa6abb5f153db2b6f5d7_ec991e4c_75" src="https://github.com/user-attachments/assets/731e80c7-18e8-4619-adc0-c015bb27bf7b" /><img width="498" height="329" alt="maeborowski-mae" src="https://github.com/user-attachments/assets/e5c63090-6898-46f4-9bb4-c4301338a071" /><img width="20" height="20" alt="tumblr_750724ae0b66fa6abb5f153db2b6f5d7_ec991e4c_75" src="https://github.com/user-attachments/assets/29ab4ba4-9ed4-489a-af73-43e2f7a43d43" />
+<img width="99" height="56" alt="water" src="https://github.com/user-attachments/assets/e1f14629-1ede-44c9-967b-13b76feab32d" /><img width="150" height="20" alt="e74" src="https://github.com/user-attachments/assets/f6007224-88ae-4115-b013-f7d4b5df2ee2" />
+<img width="150" height="20" alt="e64" src="https://github.com/user-attachments/assets/0f6cd070-7359-491e-8e25-0f795cc3cf5d" />
 
 
 
-                             🦊 _ Morrine | _ she/they - Demigirl / aroace 
-             _ I draw, write, play video games and other bs. that's all you kinda need to know. ☀︎
+
+                           ☆‿︵‿︵✦ _ " ..I wish I could be buried too. " ⭐︎ _  ☆‿︵‿︵✦
+                                                     🦫⛵️
+
+
+<img width="1920" height="1080" alt="rn_image_picker_lib_temp_0f899e5d-5d9b-4d04-96e3-b8fcb25ea186" src="https://github.com/user-attachments/assets/6ec7b8e2-8742-4ce5-9498-a456f817a8d2" />
+
+
+
+                              _ Morrine | _ she/they - Demigirl / aroace 
+               _ I draw, write, play video games and other bs. that's all you kinda need to know. ☀︎
                         | Make sure to sign my atabook / strawpage!!(If you want) |    
                                        ✓ _ INT / C+H are okay
-                                       
-                                         _ „ Gregg rulz ok 
-
-<img width="20" height="20" alt="tumblr_750724ae0b66fa6abb5f153db2b6f5d7_ec991e4c_75" src="https://github.com/user-attachments/assets/5bfb6988-542d-4907-ba79-4c9bd40a1b53" /><img width="485" height="256" alt="nitw-night-in-the-woods" src="https://github.com/user-attachments/assets/a95d2634-7cd9-47a3-a3f3-74538914250a" /><img width="20" height="20" alt="tumblr_750724ae0b66fa6abb5f153db2b6f5d7_ec991e4c_75" src="https://github.com/user-attachments/assets/7e220b0e-eac5-4f68-a17c-2d8ce681192c" />
+                                 
+<img width="100" height="57" alt="rn_image_picker_lib_temp_4d2cb18a-564d-4a73-8ded-ff29992f316f" src="https://github.com/user-attachments/assets/d1c1e4b0-2481-40d3-8b52-66d06347af4d" />
